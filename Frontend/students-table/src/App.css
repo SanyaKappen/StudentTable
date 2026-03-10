@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Optional tiny global baseline (keep minimal; Tailwind handles most). */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
